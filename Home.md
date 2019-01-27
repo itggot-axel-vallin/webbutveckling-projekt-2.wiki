@@ -1,6 +1,8 @@
-Welcome to the webbutveckling-projekt-2 wiki!
 Utvecklings dagbok!
 
+
+## 27/01/2019
+Idag blev jag klar med allt, gjorde iprincip allting idag, glömde skoldatorn i skolan innan helgen så fick börja från scratch. Alla mobile och desktop sidor är fungerande, javascript finns med, allt som står på checklistan är med. :)
 
 
 ##10/01/2019
